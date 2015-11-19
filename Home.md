@@ -1,4 +1,4 @@
-
+QA Control Point Template
 ***
 # r-x.x.x Submission TBC
 
