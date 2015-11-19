@@ -1,15 +1,14 @@
 # r1.4.1 Submission TBC
 
-| Area          |  Owner           |Status      | Sign-off     |
-| ------------- |:----------------:| ----------:| ------------:|
-| Product       | Maria Verdugo    |Complete    | 11/12/15     | 
-| Engineering   | Alex di Oliveira |In Progress | Est days/date| 
-| QA            | Edel Humpnreys   |Not Started |    3 days    |
+| Area           |  Owner           |Status      | Sign-off     |
+| -------------- |:----------------:| ----------:| ------------:|
+| Product Manager| Maria Verdugo    |Complete    | 11/12/15     | 
+| Engineering   | Alex di Oliveira  |In Progress | Est days/date| 
+| QA            | Edel Humpnreys    |Not Started |    3 days    |
 
 
 # Control Points
-| Control Point          |  Owner 1 (From)         |Owner 2(To)      | Acceptance Name & Date     |
-| ---------------------- |:-----------------------:| ---------------:| --------------------------:|
-|Requirement conveyed to Development & QA |Maria Verdugo
- Development & QA        
+| Control Point          |  Owner 1 (From)         |Owner 2(To)        | Acceptance Name & Date     |
+| ---------------------- |:-----------------------:| -----------------:| --------------------------:|
+|Requirement conveyed to Development & QA |Maria Verdugo|      
 |
