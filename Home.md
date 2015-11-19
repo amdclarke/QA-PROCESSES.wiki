@@ -10,6 +10,6 @@
 # Control Points
 | Control Point          |  Owner 1 (From)         |Owner 2(To)      | Acceptance Name & Date     |
 | ---------------------- |:-----------------------:| ---------------:| --------------------------:|
-|Requirement conveyed to |Maria Verdugo
+|Requirement conveyed to Development & QA |Maria Verdugo
  Development & QA        
 |
