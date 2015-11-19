@@ -10,5 +10,5 @@
 # Control Points
 | Control Point          |  Owner 1          |Owner 2      | Acceptance Name & Date     |
 | ---------------------- |:-----------------:| -----------:| --------------------------:|
-|Requirement conveyed to 
+|Requirement conveyed to |
  Development & QA        |
