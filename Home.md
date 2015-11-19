@@ -1,7 +1,10 @@
-Welcome to the QA-PROCESSES wiki!
+# r1.4.1 Submission TBC
 
-| Area          |  Owner          |Status      | Sign-off |
-| ------------- |:---------------:| ----------:| --------:|
-| Product       | Maria Verdugo   |Complete    |          | 
-| Engineering   | Alex di Oliv    |In Progress |          | 
-| QA            | are neat        |Not Started |          |
+| Area          |  Owner           |Status      | Sign-off     |
+| ------------- |:----------------:| ----------:| ------------:|
+| Product       | Maria Verdugo    |Complete    | 11/12/15     | 
+| Engineering   | Alex di Oliveira |In Progress | Est days/date| 
+| QA            | Edel Humpnreys   |Not Started |    3 days    |
+
+
+# Control Points
