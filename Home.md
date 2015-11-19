@@ -12,8 +12,8 @@ QA Control Point Template
 # Control Points
 | Control Points         |  Owner 1 (From)         | Owner 2 (To)               | Acceptance Name & Date|Acceptance Comments|
 | ---------------------- |:-----------------------:|:--------------------------:|:------------------------:|----------|
-|**1.** Requirement conveyed to Development & QA |Product Owner|Engineering QA|Alex de Oliveira 10/10/2015.  Edel Humphreys 10/10/2015|      
-|**2.** Technical Spec meets Requirements|Engineering| Product Owner, QA|_The 'To' Owner should record their name and date of their acceptance here_|
+|**1.** Requirement conveyed to Development & QA |Product Owner|Engineering QA|_The 'To' Owner should record their name and date of their acceptance here_|      
+|**2.** Technical Spec meets Requirements|Engineering| Product Owner, QA|Engineering QA|Alex de Oliveira 10/10/2015.  Edel Humphreys 10/10/2015|
 |**3.** Software Demonstrably Ready to Test|Engineering|QA, Product Owner|  
 |**4.** Software Accepted|QA|Product Owner, Engineering|
 
