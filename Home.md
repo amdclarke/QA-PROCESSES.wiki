@@ -1,9 +1,9 @@
 # r1.4.1 Submission TBC
 
-| Area           |  Owner           |Status      | Sign-off     |
-| -------------- |:----------------:| ----------:| ------------:|
+| Area           |  Owner           |Status      | Sign-off       |
+| -------------- |:----------------:| ----------:| --------------:|
 | Product Manager| Maria Verdugo    |Complete    | 11/12/15     | 
-| Engineering   | Alex di Oliveira  |In Progress | Est days/date| 
+| Engineering   | Alex di Oliveira  |In Progress | Estimate days/date| 
 | QA            | Edel Humpnreys    |Not Started |    3 days    |
 
 
