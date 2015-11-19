@@ -9,6 +9,6 @@
 
 # Control Points
 | Control Point          |  Owner 1 (From)         |Owner 2 (To)        | Acceptance Name & Date     |
-| ---------------------- |:-----------------------:| ------------------:| --------------------------:|
+| ---------------------- |:-----------------------:| --------------------:| --------------------------:|
 |**1.** Requirement conveyed to Development & QA |Product Manager|Engineering QA| Alex de Oliveira  Edel Humphreys      
 |**2.** Technical Spec meets Requirments|Engineering|Product Owner & QA|  
