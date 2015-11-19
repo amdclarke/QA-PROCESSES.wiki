@@ -10,5 +10,5 @@
 # Control Points
 | Control Point          |  Owner 1 (From)         |Owner 2(To)        | Acceptance Name & Date     |
 | ---------------------- |:-----------------------:| -----------------:| --------------------------:|
-|**1.**Requirement conveyed to Development & QA |Maria Verdugo|      
+|**1.**Requirement conveyed to Development & QA |Product Manager|Engineering QA| Alex di Oliveira  Edel Huphreys      
 |
